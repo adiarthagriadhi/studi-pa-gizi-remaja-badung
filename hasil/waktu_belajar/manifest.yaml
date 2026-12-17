@@ -1,0 +1,9 @@
+# Tujuan hasil analisis E1 bingkai ulang (waktu belajar × segmen hari) di hub Article-Preparation
+targets:
+  - article: 2026-tbd-adolescent-pa-study-time-gender
+    files:
+      - from: results.json
+        to: data/
+      - from: "*.csv"
+        to: data/tables/
+    context: [dokumen/rencana-analisis-e1-waktu-belajar.md, kode/analisis_waktu_belajar.py]
