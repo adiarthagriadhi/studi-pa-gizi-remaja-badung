@@ -1,0 +1,5 @@
+sex,barrier_no_time,pa_school_outside_pe_mean,pa_school_outside_pe_std,pa_school_outside_pe_count,pa_after_school_mean,pa_after_school_std,pa_after_school_count,pa_evenings_mean,pa_evenings_std,pa_evenings_count,pa_weekend_mean,pa_weekend_std,pa_weekend_count
+boy,0,2.4733,0.9834,450,3.0511,1.2732,450,1.9622,1.1251,450,2.7422,1.0596,450
+boy,1,2.4053,0.895,380,2.8947,1.1345,380,1.8447,0.9771,380,2.7658,1.0529,380
+girl,0,2.4164,0.9411,353,2.5411,1.2174,353,1.8669,1.119,353,2.6204,1.0323,353
+girl,1,2.3566,0.8217,715,2.3497,1.0443,715,1.779,1.0105,715,2.4629,0.8775,715
